@@ -27,21 +27,6 @@
   --shadow: none;
   color-scheme: dark;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #111418;
-    --bg-soft: #181c21;
-    --text: #e6e8eb;
-    --text-muted: #9aa4af;
-    --border: #2a3038;
-    --accent: #6ea8fe;
-    --accent-soft: #1b2a3f;
-    --highlight: #2a2714;
-    --nav-bg: rgba(17, 20, 24, 0.92);
-    --shadow: none;
-    color-scheme: dark;
-  }
-}
 body { transition: background-color 0.2s ease, color 0.2s ease; }
 
 /* theme toggle */
@@ -56,10 +41,6 @@ body { transition: background-color 0.2s ease, color 0.2s ease; }
 .theme-toggle .fa-sun { display: none; }
 :root[data-theme="dark"] .theme-toggle .fa-sun { display: inline; }
 :root[data-theme="dark"] .theme-toggle .fa-moon { display: none; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .theme-toggle .fa-sun { display: inline; }
-  :root:not([data-theme="light"]) .theme-toggle .fa-moon { display: none; }
-}
 
 /* ---------- base ---------- */
 * { box-sizing: border-box; }
@@ -176,9 +157,6 @@ section h2 {
   color: #8568ae; font-size: 12px; font-weight: 600; line-height: 14px;
 }
 :root[data-theme="dark"] .venue-note { border-color: rgba(143, 122, 229, .32); background: rgba(143, 122, 229, .14); color: var(--text); }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .venue-note { border-color: rgba(143, 122, 229, .32); background: rgba(143, 122, 229, .14); color: var(--text); }
-}
 .badge {
   display: inline-block; font-style: normal; font-size: 12px; font-weight: 600;
   padding: 1px 8px; border-radius: 999px; margin-left: 6px; vertical-align: 1px;

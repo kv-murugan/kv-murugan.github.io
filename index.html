@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
   <link rel="stylesheet" href="assets/style.css">
   <script>
-    // Apply a saved theme choice before the page paints (no flash). No saved choice = follow the system.
+    // Apply a saved theme choice before the page paints (no flash). No saved choice = light.
     try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
   </script>
 </head>
@@ -294,8 +294,7 @@
 <script>
   document.getElementById('theme-toggle').addEventListener('click', function () {
     var root = document.documentElement;
-    var current = root.getAttribute('data-theme') ||
-      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var current = root.getAttribute('data-theme') || 'light';
     var next = current === 'dark' ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
     try { localStorage.setItem('theme', next); } catch (e) {}
